@@ -1,0 +1,2 @@
+import com.example.cifarguess.NearestNeighbors;
+public class NearestNeighborsTest { public static void main(String[] args) { float[][] x={{0},{1},{2},{3},{4},{5},{99}}; int[] y={9,1,1,1,2,2,9}; float[] v=NearestNeighbors.predict(x[0],x,y,0); if(NearestNeighbors.best(v)!=1||Math.abs(v[1]-.6)>1e-6||Math.abs(v[2]-.4)>1e-6||v[9]!=0) throw new AssertionError(); System.out.println("k-NN test passed; exclusion, vote counts and top class verified"); } }

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Brand colors that look the same in light and dark mode (used by the home header). -->
+    <color name="brand_green">#1F6F5B</color>
+    <color name="brand_green_dark">#143F34</color>
+    <color name="white">#FFFFFF</color>
+
+    <!-- Answer feedback cards: green outline for correct, terracotta for incorrect. -->
+    <color name="feedback_green">#2E9E5B</color>
+    <color name="feedback_orange">#C4622D</color>
+    <color name="feedback_green_fill">#1F2E9E5B</color>
+    <color name="feedback_orange_fill">#1FC4622D</color>
+
+    <!-- Text on top of the green header. -->
+    <color name="hero_text_soft">#E6FFFFFF</color>
+    <color name="hero_text_faint">#BFFFFFFF</color>
+</resources>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Header card on the home screen: a calm green gradient. Fixed colors so it works in both themes. -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android" android:shape="rectangle">
+    <gradient
+        android:angle="315"
+        android:startColor="@color/brand_green"
+        android:endColor="@color/brand_green_dark" />
+    <corners android:radius="28dp" />
+</shape>

@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- ================= THEME COLOR NAMES =================
+         Each theme gives these names different colors, so the same XML layouts
+         work in both light and dark mode. Layouts use them like ?attr/appText. -->
+    <attr name="appBackground" format="color" />
+    <attr name="appSurface" format="color" />
+    <attr name="appSurfaceSoft" format="color" />
+    <attr name="appText" format="color" />
+    <attr name="appMuted" format="color" />
+    <attr name="appAccent" format="color" />
+    <attr name="appOnAccent" format="color" />   <!-- text that sits ON an accent-colored button -->
+    <attr name="appHighlight" format="color" />  <!-- warm secondary color for bonuses and badges -->
+    <attr name="appBorder" format="color" />
+    <attr name="appRipple" format="color" />
+
+    <!-- Light theme: warm paper background, deep green accent. -->
+    <style name="Theme.Cifar.Light" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:colorAccent">#1F6F5B</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:statusBarColor">#F5F2EA</item>
+        <item name="android:navigationBarColor">#F5F2EA</item>
+        <item name="android:windowBackground">#F5F2EA</item>
+        <item name="appBackground">#F5F2EA</item>
+        <item name="appSurface">#FFFFFF</item>
+        <item name="appSurfaceSoft">#E9F0EA</item>
+        <item name="appText">#1E2A24</item>
+        <item name="appMuted">#66726B</item>
+        <item name="appAccent">#1F6F5B</item>
+        <item name="appOnAccent">#FFFFFF</item>
+        <item name="appHighlight">#B5541F</item>
+        <item name="appBorder">#E3DED0</item>
+        <item name="appRipple">#261F6F5B</item>
+    </style>
+
+    <!-- Dark theme: deep green-black background, lighter green accent. -->
+    <style name="Theme.Cifar.Dark" parent="android:style/Theme.Material.NoActionBar">
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:colorAccent">#5CC4A4</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:statusBarColor">#0F1613</item>
+        <item name="android:navigationBarColor">#0F1613</item>
+        <item name="android:windowBackground">#0F1613</item>
+        <item name="appBackground">#0F1613</item>
+        <item name="appSurface">#17211C</item>
+        <item name="appSurfaceSoft">#213029</item>
+        <item name="appText">#EBF2ED</item>
+        <item name="appMuted">#9BAEA3</item>
+        <item name="appAccent">#5CC4A4</item>
+        <item name="appOnAccent">#0B1A14</item>
+        <item name="appHighlight">#F0A070</item>
+        <item name="appBorder">#2C3B33</item>
+        <item name="appRipple">#405CC4A4</item>
+    </style>
+
+    <!-- ================= TEXT STYLES =================
+         A style bundles several attributes so every screen looks consistent. -->
+    <style name="Text.Eyebrow" parent="">
+        <item name="android:textSize">12sp</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:letterSpacing">0.1</item>
+        <item name="android:textColor">?attr/appAccent</item>
+    </style>
+
+    <!-- Titles use the built-in serif font for a bookish, less "app template" feel. -->
+    <style name="Text.Title" parent="">
+        <item name="android:textSize">30sp</item>
+        <item name="android:fontFamily">serif</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">?attr/appText</item>
+    </style>
+
+    <style name="Text.Heading" parent="">
+        <item name="android:textSize">17sp</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:textColor">?attr/appText</item>
+    </style>
+
+    <style name="Text.Body" parent="">
+        <item name="android:textSize">15sp</item>
+        <item name="android:lineSpacingExtra">3dp</item>
+        <item name="android:textColor">?attr/appText</item>
+    </style>
+
+    <style name="Text.Muted" parent="">
+        <item name="android:textSize">13sp</item>
+        <item name="android:lineSpacingExtra">3dp</item>
+        <item name="android:textColor">?attr/appMuted</item>
+    </style>
+
+    <!-- Small rounded label used for Score, Streak and the You-vs-AI tally. -->
+    <style name="Text.Pill" parent="">
+        <item name="android:background">@drawable/bg_pill</item>
+        <item name="android:gravity">center</item>
+        <item name="android:paddingLeft">8dp</item>
+        <item name="android:paddingRight">8dp</item>
+        <item name="android:paddingTop">7dp</item>
+        <item name="android:paddingBottom">7dp</item>
+        <item name="android:textSize">13sp</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:textColor">?attr/appText</item>
+    </style>
+
+    <!-- ================= BUTTON STYLES ================= -->
+    <style name="Button.Primary" parent="android:style/Widget.Material.Button">
+        <item name="android:background">@drawable/bg_button_primary</item>
+        <item name="android:textColor">@color/btn_primary_text</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:minHeight">54dp</item>
+        <item name="android:stateListAnimator">@null</item>
+    </style>
+
+    <style name="Button.Secondary" parent="android:style/Widget.Material.Button">
+        <item name="android:background">@drawable/bg_button_secondary</item>
+        <item name="android:textColor">@color/btn_secondary_text</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:minHeight">48dp</item>
+        <item name="android:stateListAnimator">@null</item>
+    </style>
+
+    <style name="Button.Link" parent="android:style/Widget.Material.Button.Borderless">
+        <item name="android:background">@drawable/bg_button_link</item>
+        <item name="android:textColor">@color/btn_secondary_text</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:minHeight">40dp</item>
+    </style>
+</resources>

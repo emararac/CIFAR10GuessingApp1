@@ -1,0 +1,5 @@
+Optional stronger CNN: download the FLOAT32 pretrainedResnet.tflite from
+https://github.com/mlcommons/tiny/blob/master/benchmark/training/image_classification/trained_models/pretrainedResnet.tflite
+Use Download raw file. Rename it cifar10.tflite and place it alongside this text file.
+This is a CIFAR-10 ResNet8 model, not the professor's MNIST digit.tflite.
+Without the file, the game automatically uses the built-in k-NN classifier.

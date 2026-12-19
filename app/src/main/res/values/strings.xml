@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CIFAR-10 Guess &amp; Learn</string>
+
+    <!-- Home screen -->
+    <string name="home_eyebrow">IS 413  ·  MACHINE LEARNING</string>
+    <string name="home_title">Guess the image.\nLearn how it works.</string>
+    <string name="home_subtitle">Ten categories of tiny 32 × 32 photos. Can you beat a small image classifier?</string>
+    <string name="home_categories">Airplane · Car · Bird · Cat · Deer · Dog · Frog · Horse · Ship · Truck</string>
+    <string name="play_heading">Start a round</string>
+    <string name="play_difficulty">Difficulty</string>
+    <string name="play_start">Start guessing</string>
+    <string name="progress_heading">YOUR PROGRESS</string>
+    <string name="stat_last">Last score</string>
+    <string name="stat_best">Best score</string>
+    <string name="stat_review">To review</string>
+    <string name="btn_review">Review missed images</string>
+    <string name="mastery_heading">BY CATEGORY</string>
+    <string name="mastery_caption">Share of your answers that were correct. Play a few rounds to fill this in.</string>
+    <string name="badges_heading">BADGES</string>
+    <string name="switch_dark">Dark mode</string>
+    <string name="btn_reset">Reset progress</string>
+    <string name="scoring_note">Scoring: 10, 15 or 20 points per correct answer (Easy, Normal, Hard). An answer within 5 seconds earns 3 extra points, and 3 correct in a row earns 5 extra. Hint and 50/50 each cost 5 points. The AI plays at your level: weakest on Easy, in between on Normal, strongest (but not perfect) on Hard.</string>
+    <string name="home_footnote">The AI uses a small nearest-neighbor demo unless a compatible CIFAR-10 neural network is installed. The correct answer always comes from the dataset label.</string>
+    <string name="cd_difficulty">Difficulty level</string>
+
+    <!-- Quiz screen -->
+    <string name="quiz_progress_default">QUESTION 1 OF 10</string>
+    <string name="quiz_score_default">Score 0</string>
+    <string name="quiz_streak_default">Streak 0</string>
+    <string name="quiz_tally_default">You 0 : 0 AI</string>
+    <string name="quiz_prompt">What do you see?</string>
+    <string name="btn_hint">Hint</string>
+    <string name="btn_fifty">50/50</string>
+    <string name="btn_next">Next image</string>
+    <string name="ai_heading">THE AI\'S GUESS</string>
+    <string name="cd_quiz_image">CIFAR-10 image for guessing</string>
+
+    <!-- Review screen -->
+    <string name="review_eyebrow">MISSED IMAGE REVIEW</string>
+    <string name="review_title">Learn from mistakes</string>
+    <string name="review_subtitle">Tap a missed image to revisit its category, or practice them all in a short round.</string>
+    <string name="review_empty">No missed images yet. Play a round first.</string>
+    <string name="btn_practice">Practice these images</string>
+    <string name="btn_clear">Clear review list</string>
+</resources>

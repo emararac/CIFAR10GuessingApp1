@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Button text uses the theme's "on accent" color, and turns muted gray when the button is disabled. -->
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_enabled="false" android:color="?attr/appMuted" />
+    <item android:color="?attr/appOnAccent" />
+</selector>
